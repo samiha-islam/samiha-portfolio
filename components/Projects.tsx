@@ -1,0 +1,96 @@
+const projects = [
+  {
+    title: "Online Bookstore Management System",
+    type: "Group Project — 3 Members",
+    description:
+      "A web-based bookstore management system designed to manage products, users, carts, orders, and bookstore operations.",
+    technologies: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
+    github: "https://github.com/Nusrat-Rahe/shop_db",
+    image: "/bookstore.jpg",
+  },
+  {
+    title: "Mood Music Player",
+    type: "Group Project",
+    description:
+      "A Java Swing app that recommends songs based on the user’s mood and lets them open the selected track directly on YouTube.",
+    technologies: ["Java", "Swing", "AWT", "YouTube API"],
+    github: "https://github.com/samiha-islam/MoodMusicPlayer",
+    image: "/mood-music.jpg",
+  },
+];
+
+type Project = {
+  title: string;
+  type: string;
+  description: string;
+  technologies: string[];
+  github: string;
+  image: string;
+};
+
+export default function Projects() {
+  return (
+    <section id="projects" className="px-6 py-24">
+      <div className="mx-auto max-w-6xl">
+
+        <h2 className="text-center text-3xl font-black tracking-tight text-[#173B36] md:text-4xl">
+          Projects
+        </h2>
+
+        <div className="mt-10 flex justify-center">
+          <div className="grid w-full max-w-4xl gap-6 md:grid-cols-2">
+            {projects.map((project) => (
+              <div
+                key={project.title}
+                className="overflow-hidden rounded-2xl border border-[#DCE7E5] bg-[#FFFFFF] transition hover:-translate-y-1 hover:border-[#12968A]"
+              >
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  className="h-32 w-full object-cover"
+                />
+
+                <div className="p-5">
+                  <h3 className="text-xl font-bold text-[#173B36]">
+                    {project.title}
+                  </h3>
+
+                  <p className="mt-2 text-sm text-[#12968A]">
+                    {project.type}
+                  </p>
+
+                  <p className="mt-3 text-sm leading-6 text-[#456560]">
+                    {project.description}
+                  </p>
+
+                  <div className="mt-4 flex flex-wrap gap-2">
+                    {project.technologies.map((technology) => (
+                      <span
+                        key={technology}
+                        className="rounded-full border border-[#DCE7E5] bg-[#EAF3F1] px-2.5 py-1 text-xs text-[#12968A]"
+                      >
+                        {technology}
+                      </span>
+                    ))}
+                  </div>
+
+                  <div className="mt-5">
+                    <a
+                      href={project.github}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-sm font-semibold text-[#12968A] hover:text-[#0C6B62] hover:underline"
+                    >
+                      GitHub Link
+                    </a>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+      </div>
+    </section>
+  );
+}
