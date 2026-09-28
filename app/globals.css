@@ -3,9 +3,20 @@
 html {
   scroll-behavior: smooth;
 }
-
 body {
-  background: #F5FBFA;
+  background: linear-gradient(135deg, #F8F4F0 0%, #E2F0ED 100%);
+  background-attachment: fixed;
   color: #456560;
   font-family: Arial, Helvetica, sans-serif;
+}
+@theme {
+  --color-background: #F3F9F7;
+  --color-surface: #FFFFFF;
+  --color-heading: #173B36;
+  --color-text:#304F4A;
+  --color-primary: #12968A;
+  --color-secondary: #DCE7E5;
+  --color-button: #EAF3F1;
+  --color-button-hover: #D4F0EB;
+  --color-footer:#D5EBE6;
 }

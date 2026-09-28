@@ -23,12 +23,12 @@ export default function MessageForm() {
   };
 
   return (
-    <div className="border-t border-[#DCE7E5] pt-6 md:border-l md:border-t-0 md:pl-6 md:pt-0">
-      <h2 className="text-xl font-black tracking-tight text-[#173B36] md:text-2xl">
+    <div className="border-t border-secondary pt-6 md:border-l md:border-t-0 md:pl-6 md:pt-0">
+      <h2 className="text-xl font-black tracking-tight text-heading md:text-2xl">
         Send Me a Message
       </h2>
 
-      <p className="mt-2 text-xs text-[#456560]">
+      <p className="mt-2 text-xs text-text">
         Feel free to send me a message.
       </p>
 
@@ -38,7 +38,7 @@ export default function MessageForm() {
           name="name"
           placeholder="Name"
           required
-          className="w-full rounded-lg border border-[#DCE7E5] bg-[#FFFFFF] px-2.5 py-2 text-sm text-[#173B36] outline-none transition placeholder:text-[#8FA6A2] focus:border-[#12968A]"
+          className="w-full rounded-lg border border-secondary bg-surface px-2.5 py-2 text-sm text-heading outline-none transition placeholder:text-text focus:border-primary"
         />
 
         <input
@@ -46,7 +46,7 @@ export default function MessageForm() {
           name="email"
           placeholder="Email"
           required
-          className="w-full rounded-lg border border-[#DCE7E5] bg-[#FFFFFF] px-2.5 py-2 text-sm text-[#173B36] outline-none transition placeholder:text-[#8FA6A2] focus:border-[#12968A]"
+          className="w-full rounded-lg border border-secondary bg-surface px-2.5 py-2 text-sm text-heading outline-none transition placeholder:text-text focus:border-primary"
         />
 
         <textarea
@@ -54,12 +54,12 @@ export default function MessageForm() {
           rows={3}
           placeholder="Write your message..."
           required
-          className="w-full resize-none rounded-lg border border-[#DCE7E5] bg-[#FFFFFF] px-2.5 py-2 text-sm text-[#173B36] outline-none transition placeholder:text-[#8FA6A2] focus:border-[#12968A]"
+          className="w-full resize-none rounded-lg border border-secondary bg-surface px-2.5 py-2 text-sm text-heading outline-none transition placeholder:text-text focus:border-primary"
         />
 
         <button
           type="submit"
-          className="w-full rounded-lg bg-[#12968A] px-3 py-2 text-sm font-semibold text-white transition hover:bg-[#0C6B62] active:bg-[#0C6B62]"
+          className="w-full rounded-lg bg-primary px-3 py-2 text-sm font-semibold text-white transition hover:brightness-90 active:brightness-90"
         >
           Send Message
         </button>

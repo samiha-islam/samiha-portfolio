@@ -33,16 +33,17 @@ export default function Projects() {
     <section id="projects" className="px-6 py-24">
       <div className="mx-auto max-w-6xl">
 
-        <h2 className="text-center text-3xl font-black tracking-tight text-[#173B36] md:text-4xl">
+        <h2 className="text-center text-3xl font-black tracking-tight text-heading md:text-4xl">
           Projects
         </h2>
 
         <div className="mt-10 flex justify-center">
           <div className="grid w-full max-w-4xl gap-6 md:grid-cols-2">
+
             {projects.map((project) => (
               <div
                 key={project.title}
-                className="overflow-hidden rounded-2xl border border-[#DCE7E5] bg-[#FFFFFF] transition hover:-translate-y-1 hover:border-[#12968A]"
+                className="overflow-hidden rounded-2xl bg-white/70 shadow-[0_14px_35px_rgba(18,150,138,0.16)] backdrop-blur-sm transition duration-300 hover:-translate-y-1 hover:border hover:border-primary/50"
               >
                 <img
                   src={project.image}
@@ -51,15 +52,15 @@ export default function Projects() {
                 />
 
                 <div className="p-5">
-                  <h3 className="text-xl font-bold text-[#173B36]">
+                  <h3 className="text-xl font-bold text-heading">
                     {project.title}
                   </h3>
 
-                  <p className="mt-2 text-sm text-[#12968A]">
+                  <p className="mt-2 text-sm text-primary">
                     {project.type}
                   </p>
 
-                  <p className="mt-3 text-sm leading-6 text-[#456560]">
+                  <p className="mt-3 text-sm leading-6 text-text">
                     {project.description}
                   </p>
 
@@ -67,7 +68,7 @@ export default function Projects() {
                     {project.technologies.map((technology) => (
                       <span
                         key={technology}
-                        className="rounded-full border border-[#DCE7E5] bg-[#EAF3F1] px-2.5 py-1 text-xs text-[#12968A]"
+                        className="rounded-full border border-secondary bg-button px-2.5 py-1 text-xs text-primary"
                       >
                         {technology}
                       </span>
@@ -79,7 +80,7 @@ export default function Projects() {
                       href={project.github}
                       target="_blank"
                       rel="noreferrer"
-                      className="text-sm font-semibold text-[#12968A] hover:text-[#0C6B62] hover:underline"
+                      className="text-sm font-semibold text-primary hover:text-[#0C6B62] hover:underline"
                     >
                       GitHub Link
                     </a>
@@ -87,6 +88,7 @@ export default function Projects() {
                 </div>
               </div>
             ))}
+
           </div>
         </div>
 

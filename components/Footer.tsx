@@ -1,7 +1,9 @@
 export default function Footer() {
   return (
-    <footer className="border-t border-[#DCE7E5] bg-[#DCEEE8] px-6 py-5 text-center text-sm text-[#456560]">
-      ©{new Date().getFullYear()} Samiha Islam. All Rights Reserved.
+    <footer className="border-t border-primary/20 bg-footer px-4 py-4 text-center text-sm text-text">
+      © {new Date().getFullYear()}{" "}
+      <span className="font-semibold text-heading">Samiha Islam</span>.
+      {" "}All Rights Reserved.
     </footer>
   );
 }

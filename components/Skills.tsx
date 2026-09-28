@@ -22,11 +22,12 @@ const skills = [
     items: "GitHub, VS Code, Google Colab, Kaggle, Vercel",
   },
 ];
+
 export default function Skills() {
   return (
     <section id="skills" className="px-4 py-16">
       <div className="mx-auto max-w-4xl">
-        <h2 className="text-center text-2xl font-black tracking-tight text-[#173B36] md:text-3xl">
+        <h2 className="text-center text-2xl font-black tracking-tight text-heading md:text-3xl">
           Skills & Technologies
         </h2>
 
@@ -34,19 +35,19 @@ export default function Skills() {
           {skills.map(({ icon: Icon, title, items }) => (
             <div
               key={title}
-              className="rounded-2xl border border-[#DCE7E5] bg-[#FFFFFF] p-5 transition hover:-translate-y-1 hover:border-[#12968A]"
+              className="rounded-2xl bg-white/70 p-5 shadow-[0_10px_30px_rgba(18,150,138,0.14)] backdrop-blur-sm transition duration-300 hover:-translate-y-1 hover:border hover:border-primary/50"
             >
               <div className="flex items-center gap-2.5">
-                <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#DCEEE8]">
-                  <Icon className="text-sm text-[#12968A]" />
+                <div className="flex h-8 w-8 items-center justify-center rounded-full bg-footer">
+                  <Icon className="text-sm text-primary" />
                 </div>
 
-                <h3 className="text-sm font-bold uppercase tracking-wide text-[#12968A]">
+                <h3 className="text-sm font-bold uppercase tracking-wide text-primary">
                   {title}
                 </h3>
               </div>
 
-              <p className="mt-3 text-sm leading-6 text-[#456560]">
+              <p className="mt-3 text-sm leading-6 text-text">
                 {items}
               </p>
             </div>

@@ -1,10 +1,11 @@
 export default function Navbar() {
   return (
-    <nav className="fixed top-0 z-50 w-full border-b border-[#DCE7E5] bg-[#F5FBFA]/90 backdrop-blur-xl">
+    <nav className="fixed top-0 z-50 w-full border-b border-secondary bg-surface/90 backdrop-blur-xl">
       <div className="mx-auto max-w-6xl flex flex-col items-center justify-between gap-1 px-6 py-3 md:flex-row md:gap-3">
+
         <a
           href="#home"
-          className="text-xl font-black tracking-wide text-[#0C6B62]"
+          className="text-xl font-black tracking-wide text-primary"
         >
           Samiha
         </a>
@@ -12,39 +13,40 @@ export default function Navbar() {
         <div className="flex flex-wrap justify-center gap-x-3 gap-y-1 text-xs md:gap-x-5 md:text-sm">
           <a
             href="#about"
-            className="font-semibold text-[#456560] transition hover:text-[#12968A]"
+            className="font-semibold text-text transition hover:text-primary"
           >
             About
           </a>
 
           <a
             href="#skills"
-            className="font-semibold text-[#456560] transition hover:text-[#12968A]"
+            className="font-semibold text-text transition hover:text-primary"
           >
             Skills
           </a>
 
           <a
             href="#education"
-            className="font-semibold text-[#456560] transition hover:text-[#12968A]"
+            className="font-semibold text-text transition hover:text-primary"
           >
             Education
           </a>
 
           <a
             href="#projects"
-            className="font-semibold text-[#456560] transition hover:text-[#12968A]"
+            className="font-semibold text-text transition hover:text-primary"
           >
             Projects
           </a>
 
           <a
             href="#contact"
-            className="font-semibold text-[#456560] transition hover:text-[#12968A]"
+            className="font-semibold text-text transition hover:text-primary"
           >
             Contact
           </a>
         </div>
+
       </div>
     </nav>
   );
