@@ -13,35 +13,35 @@ export default function Navbar() {
         <div className="flex flex-wrap justify-center gap-x-3 gap-y-1 text-xs md:gap-x-5 md:text-sm">
           <a
             href="#about"
-            className="font-semibold text-text transition hover:text-primary"
+            className="font-semibold text-text transition hover:text-primary active:text-[#0C6B62]"
           >
             About
           </a>
 
           <a
             href="#skills"
-            className="font-semibold text-text transition hover:text-primary"
+            className="font-semibold text-text transition hover:text-primary active:text-[#0C6B62]"
           >
             Skills
           </a>
 
           <a
             href="#education"
-            className="font-semibold text-text transition hover:text-primary"
+            className="font-semibold text-text transition hover:text-primary active:text-[#0C6B62]"
           >
             Education
           </a>
 
           <a
             href="#projects"
-            className="font-semibold text-text transition hover:text-primary"
+            className="font-semibold text-text transition hover:text-primary active:text-[#0C6B62]"
           >
             Projects
           </a>
 
           <a
             href="#contact"
-            className="font-semibold text-text transition hover:text-primary"
+            className="font-semibold text-text transition hover:text-primary active:text-[#0C6B62]"
           >
             Contact
           </a>
