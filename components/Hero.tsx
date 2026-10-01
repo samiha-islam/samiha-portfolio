@@ -9,8 +9,7 @@ export default function Hero() {
     >
       <div className="mx-auto grid max-w-6xl items-center gap-12 md:grid-cols-2">
 
-        {/* Picture */}
-        <div className="order-1 flex justify-center md:order-2">
+        <div className="order-1 flex justify-center pt-2 md:order-2">
           <img
             src="/profile.jpg"
             alt="Samiha Islam"
@@ -18,7 +17,7 @@ export default function Hero() {
           />
         </div>
 
-        {/* Text */}
+        
         <div className="order-2 text-center md:order-1 md:text-left">
 
           <p className="mb-4 text-xs font-semibold uppercase text-primary sm:text-base md:text-xl">
@@ -34,7 +33,7 @@ export default function Hero() {
             interest in research and practical problem solving.
           </p>
 
-          {/* Buttons */}
+          
           <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center md:justify-start">
 
             <a
@@ -54,7 +53,7 @@ export default function Hero() {
 
           </div>
 
-          {/* Social Icons */}
+          
           <div className="mt-6 flex justify-center gap-5 md:justify-start">
 
             <a

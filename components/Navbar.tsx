@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { Sun, Moon } from "lucide-react";
 
 export default function Navbar() {
-  const [darkMode, setDarkMode] = useState(false);
+   const [darkMode, setDarkMode] = useState(false);
 
   useEffect(() => {
     const savedMode = localStorage.getItem("darkMode");
@@ -26,7 +26,7 @@ export default function Navbar() {
     } else {
       document.documentElement.classList.remove("dark");
     }
-  };
+  }; 
 
   return (
     <nav className="fixed top-0 z-50 w-full border-b border-secondary bg-surface/90 backdrop-blur-xl">
@@ -75,7 +75,7 @@ export default function Navbar() {
           >
             Contact
           </a>
-
+        
           <button
             onClick={toggleDarkMode}
             className="ml-1 p-1 text-primary transition hover:scale-110"
