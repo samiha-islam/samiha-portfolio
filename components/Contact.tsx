@@ -9,7 +9,7 @@ export default function Contact() {
         Contact
       </h2>
 
-      <div className="mx-auto grid max-w-2xl gap-5 rounded-2xl bg-surface/70 p-5 card-shadow backdrop-blur-sm transition duration-300 hover:border hover:border-primary/50 md:grid-cols-2 md:p-7">
+      <div className="mx-auto grid max-w-2xl gap-5 rounded-2xl bg-surface/70 p-5 card-shadow backdrop-blur-sm transition hover:border hover:border-primary/50 md:grid-cols-2 md:p-7">
 
         <div className="flex flex-col justify-center text-center md:text-left">
           <h2 className="text-2xl font-black tracking-tight text-heading md:text-3xl">

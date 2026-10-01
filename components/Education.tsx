@@ -8,7 +8,7 @@ export default function Education() {
 
         <div className="mx-auto mt-10 max-w-2xl space-y-6">
 
-          <div className="rounded-xl border-l-4 border-primary bg-surface/70 p-8 card-shadow backdrop-blur-sm transition duration-300 hover:outline hover:outline-1 hover:outline-primary/50">
+          <div className="rounded-xl border-l-4 border-primary bg-surface/70 p-8 card-shadow backdrop-blur-sm hover:outline hover:outline-1 hover:outline-primary/50">
             <p className="text-sm text-primary">
               2024 - Present
             </p>
@@ -26,7 +26,7 @@ export default function Education() {
             </p>
           </div>
 
-          <div className="rounded-xl border-l-4 border-primary bg-surface/70 p-8 card-shadow backdrop-blur-sm transition duration-300 hover:outline hover:outline-1 hover:outline-primary/50">
+          <div className="rounded-xl border-l-4 border-primary bg-surface/70 p-8 card-shadow backdrop-blur-sm hover:outline hover:outline-1 hover:outline-primary/50">
             <p className="text-sm text-primary">
               2022 - 2023
             </p>

@@ -35,7 +35,7 @@ export default function Skills() {
           {skills.map(({ icon: Icon, title, items }) => (
             <div
               key={title}
-              className="rounded-2xl bg-surface/70 p-5 card-shadow backdrop-blur-sm transition duration-300 hover:-translate-y-1 hover:border hover:border-primary/50"
+              className="rounded-2xl bg-surface/70 p-5 card-shadow backdrop-blur-sm hover:-translate-y-1 hover:border hover:border-primary/50"
             >
               <div className="flex items-center gap-2.5">
                 <div className="flex h-8 w-8 items-center justify-center rounded-full bg-footer">
