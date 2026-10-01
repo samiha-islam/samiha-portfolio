@@ -3,6 +3,7 @@
 html {
   scroll-behavior: smooth;
 }
+
 body {
   background: linear-gradient(135deg, #F9EEF0 0%, #DDE4F3 100%);
   background-attachment: fixed;
@@ -24,4 +25,27 @@ body {
   --color-button: #E6E3EE;
   --color-button-hover: #D8D4E6;
   --color-footer: #E1DEEA;
+}
+
+/* Dark mode */
+
+.dark {
+  --color-surface: #1B2030;
+  --color-heading: #E8ECF7;
+  --color-text: #C3C9D8;
+  --color-primary: #9BAFD3;
+  --color-primary-hover: #B4C4E0;
+  --color-secondary: #3A4257;
+  --color-button: #2A3042;
+  --color-button-hover: #353C50;
+  --color-footer: #242A3A;
+}
+
+.dark body {
+  background: #171923;
+  color: #C3C9D8;
+}
+
+.dark .card-shadow {
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.30);
 }
