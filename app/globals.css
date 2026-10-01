@@ -4,19 +4,24 @@ html {
   scroll-behavior: smooth;
 }
 body {
-  background: linear-gradient(135deg, #F8F4F0 0%, #E2F0ED 100%);
+  background: linear-gradient(135deg, #F9EEF0 0%, #DDE4F3 100%);
   background-attachment: fixed;
-  color: #456560;
+  color: #475066;
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.card-shadow {
+  box-shadow: 0 14px 35px rgba(52, 86, 139, 0.14);
+}
+
 @theme {
-  --color-background: #F3F9F7;
   --color-surface: #FFFFFF;
-  --color-heading: #173B36;
-  --color-text:#304F4A;
-  --color-primary: #12968A;
-  --color-secondary: #DCE7E5;
-  --color-button: #EAF3F1;
-  --color-button-hover: #D4F0EB;
-  --color-footer:#D5EBE6;
+  --color-heading: #253A67;
+  --color-text: #475066;
+  --color-primary: #34568B;
+  --color-primary-hover: #263F68;
+  --color-secondary: #C9CEE0;
+  --color-button: #E6E3EE;
+  --color-button-hover: #D8D4E6;
+  --color-footer: #E1DEEA;
 }

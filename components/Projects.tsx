@@ -43,7 +43,7 @@ export default function Projects() {
             {projects.map((project) => (
               <div
                 key={project.title}
-                className="overflow-hidden rounded-2xl bg-white/70 shadow-[0_14px_35px_rgba(18,150,138,0.16)] backdrop-blur-sm transition duration-300 hover:-translate-y-1 hover:border hover:border-primary/50"
+                className="overflow-hidden rounded-2xl bg-surface/70 card-shadow backdrop-blur-sm transition duration-300 hover:-translate-y-1 hover:border hover:border-primary/50"
               >
                 <img
                   src={project.image}

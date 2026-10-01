@@ -27,7 +27,7 @@ export default function Skills() {
   return (
     <section id="skills" className="px-4 py-16">
       <div className="mx-auto max-w-4xl">
-        <h2 className="text-center text-2xl font-black tracking-tight text-heading md:text-3xl">
+        <h2 className="text-center text-3xl font-black tracking-tight text-heading md:text-3xl">
           Skills & Technologies
         </h2>
 
@@ -35,7 +35,7 @@ export default function Skills() {
           {skills.map(({ icon: Icon, title, items }) => (
             <div
               key={title}
-              className="rounded-2xl bg-white/70 p-5 shadow-[0_10px_30px_rgba(18,150,138,0.14)] backdrop-blur-sm transition duration-300 hover:-translate-y-1 hover:border hover:border-primary/50"
+              className="rounded-2xl bg-surface/70 p-5 card-shadow backdrop-blur-sm transition duration-300 hover:-translate-y-1 hover:border hover:border-primary/50"
             >
               <div className="flex items-center gap-2.5">
                 <div className="flex h-8 w-8 items-center justify-center rounded-full bg-footer">

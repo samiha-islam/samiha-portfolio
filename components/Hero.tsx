@@ -1,44 +1,92 @@
+import { FaGithub, FaWhatsapp } from "react-icons/fa";
+import { MdEmail } from "react-icons/md";
+
 export default function Hero() {
   return (
     <section
       id="home"
-      className="flex items-center justify-center px-4 py-24 sm:px-6"
+      className="flex min-h-screen items-center justify-center px-4 py-24 sm:px-6"
     >
-      <div className="text-center">
+      <div className="mx-auto grid max-w-6xl items-center gap-12 md:grid-cols-2">
 
-        <p className="mb-4 text-xs font-semibold uppercase text-primary sm:text-base md:text-xl">
-          Hello, I'm
-        </p>
+        {/* Picture */}
+        <div className="order-1 flex justify-center md:order-2">
+          <img
+            src="/profile.jpg"
+            alt="Samiha Islam"
+            className="h-64 w-64 scale-110 rounded-full border-4 border-secondary object-cover sm:h-72 sm:w-72 md:h-80 md:w-80"
+          />
+        </div>
 
-        <h1 className="text-3xl font-black text-heading sm:text-4xl md:text-6xl">
-          Samiha Islam
-        </h1>
+        {/* Text */}
+        <div className="order-2 text-center md:order-1 md:text-left">
 
-        <p className="mt-6 max-w-2xl text-sm leading-7 text-text sm:text-base md:text-xl">
-          An aspiring AI and machine learning enthusiast with a growing
-          interest in research and practical problem solving.
-        </p>
+          <p className="mb-4 text-xs font-semibold uppercase text-primary sm:text-base md:text-xl">
+            Hello, I'm
+          </p>
 
-        <img
-          src="/profile.jpg"
-          alt="Samiha Islam"
-          className="mx-auto mt-10 h-56 w-56 rounded-full border-4 border-secondary object-cover scale-110 sm:h-64 sm:w-64 md:h-72 md:w-72"
-        />
+          <h1 className="text-3xl font-black text-heading sm:text-4xl md:text-6xl">
+            Samiha Islam
+          </h1>
 
-        <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
-          <a
-            href="#projects"
-            className="rounded-lg border border-primary bg-button px-6 py-2.5 text-sm font-semibold text-primary transition hover:bg-button-hover"
-          >
-            View My Projects
-          </a>
+          <p className="mt-6 max-w-2xl text-sm leading-7 text-text sm:text-base md:text-xl">
+            An aspiring AI and machine learning enthusiast with a growing
+            interest in research and practical problem solving.
+          </p>
 
-          <a
-            href="#contact"
-            className="rounded-lg border border-primary bg-button px-6 py-2.5 text-sm font-semibold text-primary transition hover:bg-button-hover"
-          >
-            Contact Me
-          </a>
+          {/* Buttons */}
+          <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center md:justify-start">
+
+            <a
+              href="#projects"
+              className="rounded-lg border border-primary bg-button px-6 py-2.5 text-sm font-semibold text-primary transition hover:bg-button-hover"
+            >
+              View My Projects
+            </a>
+
+            <a
+              href="/Samiha_Islam_Resume.pdf"
+              download
+              className="rounded-lg border border-primary bg-button px-6 py-2.5 text-sm font-semibold text-primary transition hover:bg-button-hover"
+            >
+              Download Resume
+            </a>
+
+          </div>
+
+          {/* Social Icons */}
+          <div className="mt-6 flex justify-center gap-5 md:justify-start">
+
+            <a
+              href="https://github.com/samiha-islam"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+              className="text-text transition hover:text-primary"
+            >
+              <FaGithub size={24} />
+            </a>
+
+            <a
+              href="mailto:islamsamiha151@gmail.com"
+              aria-label="Email"
+              className="text-text transition hover:text-primary"
+            >
+              <MdEmail size={26} />
+            </a>
+
+            <a
+              href="https://wa.me/8801864765006"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="WhatsApp"
+              className="text-text transition hover:text-primary"
+            >
+              <FaWhatsapp size={25} />
+            </a>
+
+          </div>
+
         </div>
 
       </div>

@@ -7,7 +7,7 @@ export default function About() {
           About Me
         </h2>
 
-        <div className="mt-8 rounded-2xl bg-white/70 p-6 shadow-[0_14px_35px_rgba(18,150,138,0.16)] backdrop-blur-sm transition duration-300 hover:border hover:border-primary/50">
+        <div className="mt-8 rounded-2xl bg-surface/70 p-6 card-shadow backdrop-blur-sm transition duration-300 hover:border hover:border-primary/50">
           <p className="text-center text-sm leading-7 text-text sm:text-base">
             I am a Computer Science and Engineering student who enjoys learning
             new technologies and building practical projects. I am currently

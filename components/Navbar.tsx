@@ -1,11 +1,11 @@
 export default function Navbar() {
   return (
-    <nav className="fixed top-0 z-50 w-full border-b border-secondary bg-surface/90 backdrop-blur-xl">
+    <nav className="fixed top-0 z-50 w-full border-b border-secondary bg-[#F9EEF0]/90 backdrop-blur-xl">
       <div className="mx-auto max-w-6xl flex flex-col items-center justify-between gap-1 px-6 py-3 md:flex-row md:gap-3">
 
         <a
           href="#home"
-          className="text-xl font-black tracking-wide text-primary"
+          className="text-lg font-black tracking-wide text-heading"
         >
           Samiha
         </a>
