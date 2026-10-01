@@ -7,7 +7,7 @@ export default function MessageForm() {
     event.preventDefault();
     const form = event.currentTarget;
 
-    const res = await fetch("https://formspree.io/f/xaenjdok", {
+    const res = await fetch("https://formspree.io/f/mnpnrywx", {
       method: "POST",
       body: new FormData(form),
       headers: {
