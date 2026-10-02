@@ -38,7 +38,7 @@ export default function Hero() {
 
             <a
               href="#projects"
-              className="rounded-lg border border-primary bg-button px-6 py-2.5 text-sm font-semibold text-primary transition hover:bg-button-hover"
+              className="rounded-md bg-primary px-4 py-2 text-sm font-semibold text-white transition hover:bg-primary-hover"
             >
               View My Projects
             </a>
@@ -46,7 +46,7 @@ export default function Hero() {
             <a
               href="/Samiha_Islam_Resume.pdf"
               download
-              className="rounded-lg border border-primary bg-button px-6 py-2.5 text-sm font-semibold text-primary transition hover:bg-button-hover"
+              className="rounded-md border border-primary bg-transparent px-4 py-2 text-sm font-semibold text-primary transition hover:bg-button"
             >
               Download Resume
             </a>
@@ -54,24 +54,23 @@ export default function Hero() {
           </div>
 
           
-          <div className="mt-6 flex justify-center gap-5 md:justify-start">
-
+          <div className="mt-6 flex justify-center gap-2.5 md:justify-start">
             <a
               href="https://github.com/samiha-islam"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
-              className="text-text transition hover:text-primary"
+              className="flex h-11 w-11 items-center justify-center rounded-full bg-button text-primary transition duration-200 hover:scale-110 hover:bg-button-hover focus:outline-3 focus:outline-primary"
             >
-              <FaGithub size={24} />
+              <FaGithub className="text-[21px]" />
             </a>
 
             <a
               href="mailto:islamsamiha151@gmail.com"
               aria-label="Email"
-              className="text-text transition hover:text-primary"
+              className="flex h-11 w-11 items-center justify-center rounded-full bg-button text-primary transition duration-200 hover:scale-110 hover:bg-button-hover focus:outline-3 focus:outline-primary"
             >
-              <MdEmail size={26} />
+              <MdEmail className="text-[21px]" />
             </a>
 
             <a
@@ -79,11 +78,10 @@ export default function Hero() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="WhatsApp"
-              className="text-text transition hover:text-primary"
+              className="flex h-11 w-11 items-center justify-center rounded-full bg-button text-primary transition duration-200 hover:scale-110 hover:bg-button-hover focus:outline-3 focus:outline-primary"
             >
-              <FaWhatsapp size={25} />
+              <FaWhatsapp className="text-[21px]" />
             </a>
-
           </div>
 
         </div>

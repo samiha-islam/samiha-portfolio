@@ -1,6 +1,6 @@
 export default function About() {
   return (
-    <section id="about" className="px-6 py-24">
+    <section id="about" className="fade-up px-6 py-24">
       <div className="mx-auto max-w-3xl">
 
         <h2 className="text-center text-2xl font-black text-heading sm:text-3xl md:text-4xl">

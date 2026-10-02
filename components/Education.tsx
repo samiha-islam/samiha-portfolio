@@ -1,6 +1,6 @@
 export default function Education() {
   return (
-    <section id="education" className="px-6 py-24">
+    <section id="education" className="fade-up px-6 py-24">
       <div className="mx-auto max-w-5xl">
         <h2 className="text-center text-2xl font-black text-heading sm:text-3xl md:text-4xl">
           Academic Background
