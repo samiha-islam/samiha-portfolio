@@ -13,27 +13,26 @@ export default function Hero() {
           <img
             src="/profile.jpg"
             alt="Samiha Islam"
-            className="h-64 w-64 max-[312px]:scale-100 scale-110 rounded-full border-4 border-secondary object-cover sm:h-72 sm:w-72 md:h-80 md:w-80"
+            className="h-64 w-64 max-[312px]:scale-100 scale-110 rounded-full border-3 border-secondary object-cover sm:h-72 sm:w-72 md:h-80 md:w-80"
           />
         </div>
 
         
         <div className="order-2 text-center md:order-1 md:text-left">
 
-          <p className="mb-4 text-sm font-semibold uppercase text-primary sm:text-base md:text-xl">
+          <p className="mb-4 text-sm tracking-wide font-semibold uppercase text-primary sm:text-base md:text-xl">
             Hello, I'm
           </p>
 
           <h1 className="text-3xl font-black text-heading sm:text-4xl md:text-6xl">
             Samiha Islam
           </h1>
-
+          
           <p className="mt-6 max-w-2xl text-sm leading-7 text-text sm:text-base md:text-xl">
             An aspiring AI and machine learning enthusiast with a growing
             interest in research and practical problem solving.
           </p>
-
-          
+    
           <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center md:justify-start">
 
             <a
@@ -55,12 +54,12 @@ export default function Hero() {
 
           
           <div className="mt-6 flex justify-center gap-2.5 md:justify-start">
-            <a
+            <a 
               href="https://github.com/samiha-islam"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
-              className="flex h-11 w-11 items-center justify-center rounded-full bg-button text-primary transition duration-200 hover:scale-110 hover:bg-button-hover focus:outline-3 focus:outline-primary"
+              className="flex h-11 w-11 items-center justify-center rounded-full bg-button text-primary transition duration-200 hover:scale-110 hover:bg-button-hover"
             >
               <FaGithub className="text-[21px]" />
             </a>
@@ -68,7 +67,7 @@ export default function Hero() {
             <a
               href="mailto:islamsamiha151@gmail.com"
               aria-label="Email"
-              className="flex h-11 w-11 items-center justify-center rounded-full bg-button text-primary transition duration-200 hover:scale-110 hover:bg-button-hover focus:outline-3 focus:outline-primary"
+              className="flex h-11 w-11 items-center justify-center rounded-full bg-button text-primary transition duration-200 hover:scale-110 hover:bg-button-hover"
             >
               <MdEmail className="text-[21px]" />
             </a>
@@ -78,7 +77,7 @@ export default function Hero() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="WhatsApp"
-              className="flex h-11 w-11 items-center justify-center rounded-full bg-button text-primary transition duration-200 hover:scale-110 hover:bg-button-hover focus:outline-3 focus:outline-primary"
+              className="flex h-11 w-11 items-center justify-center rounded-full bg-button text-primary transition duration-200 hover:scale-110 hover:bg-button-hover"
             >
               <FaWhatsapp className="text-[21px]" />
             </a>

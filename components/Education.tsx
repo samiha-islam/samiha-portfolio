@@ -28,7 +28,7 @@ export default function Education() {
                 Sylhet, Bangladesh
               </p>
             </div>
-
+            
             <div className="rounded-xl border-l-4 border-primary bg-surface/70 p-8 card-shadow backdrop-blur-sm hover:outline hover:outline-1 hover:outline-primary/50">
               <p className="text-sm text-primary">
                 2022 - 2023
@@ -45,8 +45,8 @@ export default function Education() {
               <p className="mt-2 text-[#6F8F89]">
                 Sylhet, Bangladesh
               </p>
-            </div>
-
+            </div> 
+            
           </div>
         </div>
       </section>
