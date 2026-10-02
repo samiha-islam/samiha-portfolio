@@ -33,7 +33,7 @@ export default function Projects() {
     <section id="projects" className="px-6 py-24">
       <div className="mx-auto max-w-6xl">
 
-        <h2 className="text-center text-3xl font-black tracking-tight text-heading md:text-4xl">
+        <h2 className="text-center text-2xl font-black tracking-tight text-heading sm:text-3xl md:text-4xl">
           Projects
         </h2>
 

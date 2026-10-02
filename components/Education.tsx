@@ -2,7 +2,7 @@ export default function Education() {
   return (
     <section id="education" className="px-6 py-24">
       <div className="mx-auto max-w-5xl">
-        <h2 className="text-center text-3xl font-black text-heading md:text-4xl">
+        <h2 className="text-center text-2xl font-black text-heading sm:text-3xl md:text-4xl">
           Academic Background
         </h2>
 
@@ -13,7 +13,7 @@ export default function Education() {
               2024 - Present
             </p>
 
-            <h3 className="mt-2 text-2xl font-bold text-heading">
+            <h3 className="mt-2 text-xl font-bold text-heading sm:text-2xl">
               B.Sc. in Computer Science & Engineering
             </h3>
 
@@ -31,7 +31,7 @@ export default function Education() {
               2022 - 2023
             </p>
 
-            <h3 className="mt-2 text-2xl font-bold text-heading">
+            <h3 className="mt-2 text-xl font-bold text-heading sm:text-2xl">
               Higher Secondary Certificate (HSC)
             </h3>
 

@@ -5,7 +5,7 @@ import MessageForm from "./MessageForm";
 export default function Contact() {
   return (
     <section id="contact" className="px-4 py-12">
-      <h2 className="mb-10 text-center text-3xl font-black text-heading md:text-4xl">
+      <h2 className="mb-10 text-center text-2xl font-black text-heading sm:text-3xl md:text-4xl">
         Contact
       </h2>
 

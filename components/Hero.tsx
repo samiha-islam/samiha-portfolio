@@ -13,7 +13,7 @@ export default function Hero() {
           <img
             src="/profile.jpg"
             alt="Samiha Islam"
-            className="h-64 w-64 scale-110 rounded-full border-4 border-secondary object-cover sm:h-72 sm:w-72 md:h-80 md:w-80"
+            className="h-64 w-64 max-[312px]:scale-100 scale-110 rounded-full border-4 border-secondary object-cover sm:h-72 sm:w-72 md:h-80 md:w-80"
           />
         </div>
 

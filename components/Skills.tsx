@@ -27,7 +27,7 @@ export default function Skills() {
   return (
     <section id="skills" className="px-4 py-16">
       <div className="mx-auto max-w-4xl">
-        <h2 className="text-center text-3xl font-black tracking-tight text-heading md:text-3xl">
+        <h2 className="text-center text-2xl font-black tracking-tight text-heading sm:text-3xl md:text-4xl">
           Skills & Technologies
         </h2>
 
