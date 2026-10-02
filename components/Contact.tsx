@@ -1,10 +1,12 @@
 import { FaGithub, FaWhatsapp } from "react-icons/fa";
 import { MdEmail } from "react-icons/md";
 import MessageForm from "./MessageForm";
+import ScrollReveal from "./ScrollReveal";
 
 export default function Contact() {
   return (
-    <section id="contact" className="fade-up px-4 py-12">
+    <ScrollReveal>
+    <section id="contact" className="px-4 py-12">
       <h2 className="mb-10 text-center text-2xl font-black text-heading sm:text-3xl md:text-4xl">
         Contact
       </h2>
@@ -57,5 +59,6 @@ export default function Contact() {
 
       </div>
     </section>
+    </ScrollReveal>
   );
 }
