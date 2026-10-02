@@ -6,15 +6,15 @@ const skills = [
     items: "HTML, CSS, JavaScript, React, Next.js",
   },
   {
-    title: "Backend",
+    title: "Backend & Database",
     items: "PHP, MySQL, Node.js, Database Design",
   },
   {
-    title: "Programming Languages",
-    items: "Python, C, Java, C++",
+    title: "Programming & Data",
+    items: "Python, C, Java, C++, Numpy, Pandas",
   },
   {
-    title: "Tools",
+    title: "Tools & Platforms",
     items: "GitHub, VS Code, Google Colab, Kaggle, Vercel",
   },
 ];

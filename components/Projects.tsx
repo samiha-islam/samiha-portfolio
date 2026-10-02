@@ -40,21 +40,21 @@ export default function Projects() {
             Projects
           </h2>
 
-          <div className="mt-10 flex justify-center">
-            <div className="grid w-full max-w-4xl gap-6 md:grid-cols-2">
+          <div className="mt-9 flex justify-center">
+            <div className="grid w-full max-w-[52rem] gap-5 md:grid-cols-2">
 
               {projects.map((project) => (
                 <div
                   key={project.title}
-                  className="overflow-hidden rounded-2xl bg-surface/70 card-shadow border border-secondary backdrop-blur-sm hover:-translate-y-1 hover:border-primary/50"
+                  className="flex flex-col overflow-hidden rounded-2xl border border-secondary bg-surface/70 card-shadow backdrop-blur-sm hover:-translate-y-1 hover:border-primary/50"
                 >
                   <img
                     src={project.image}
                     alt={project.title}
-                    className="h-32 w-full object-cover"
+                    className="h-28 w-full object-cover"
                   />
 
-                  <div className="p-5">
+                  <div className="flex flex-1 flex-col p-4">
                     <h3 className="text-xl font-bold text-heading">
                       {project.title}
                     </h3>
@@ -78,7 +78,7 @@ export default function Projects() {
                       ))}
                     </div>
 
-                    <div className="mt-5">
+                    <div className="mt-auto pt-4">
                       <a
                         href={project.github}
                         target="_blank"
