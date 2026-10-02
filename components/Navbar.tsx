@@ -6,7 +6,7 @@ export default function Navbar() {
 
         <a
           href="#home"
-          className="text-lg font-black tracking-wide text-heading"
+          className="text-lg font-black tracking-wide text-[#1E3158] transition active:text-[#0C6B62]"
         >
           Samiha
         </a>

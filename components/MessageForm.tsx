@@ -24,7 +24,7 @@ export default function MessageForm() {
 
   return (
     <div className="border-t border-secondary pt-6 md:border-l md:border-t-0 md:pl-6 md:pt-0">
-      <h2 className="text-xl font-black tracking-tight text-heading md:text-2xl">
+      <h2 className="text-lg font-black tracking-tight text-heading sm:text-2xl">
         Send Me a Message
       </h2>
 

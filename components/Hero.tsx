@@ -20,7 +20,7 @@ export default function Hero() {
         
         <div className="order-2 text-center md:order-1 md:text-left">
 
-          <p className="mb-4 text-xs font-semibold uppercase text-primary sm:text-base md:text-xl">
+          <p className="mb-4 text-sm font-semibold uppercase text-primary sm:text-base md:text-xl">
             Hello, I'm
           </p>
 
