@@ -41,7 +41,7 @@ export default function Projects() {
           </h2>
 
           <div className="mt-9 flex justify-center">
-            <div className="grid w-full max-w-[52rem] gap-5 md:grid-cols-2">
+            <div className="grid w-full max-w-[500px] gap-5 sm:max-w-[560px] md:max-w-[832px] md:grid-cols-2">
 
               {projects.map((project) => (
                 <div

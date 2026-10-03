@@ -11,7 +11,7 @@ export default function Contact() {
           Contact
         </h2>
 
-        <div className="mx-auto grid max-w-2xl gap-5 rounded-2xl border border-secondary bg-surface/70 p-5 card-shadow backdrop-blur-sm transition duration-300 hover:border-primary/50 md:grid-cols-2 md:p-7">
+        <div className="mx-auto grid w-full max-w-[500px] gap-5 rounded-2xl border border-secondary bg-surface/70 p-5 card-shadow backdrop-blur-sm transition duration-300 hover:border-primary/50 sm:max-w-2xl sm:grid-cols-2 sm:p-7">
           <div className="flex flex-col justify-center text-center md:text-left">
             <h2 className="text-lg font-black tracking-tight text-heading sm:text-2xl">
               Let's Connect
