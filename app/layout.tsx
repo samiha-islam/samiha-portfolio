@@ -15,6 +15,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Samiha Islam | Portfolio",
   description: "Portfolio website of Samiha Islam, a Computer Science and Engineering student focused on AI, ML, and software development.",
+  icons: {
+    icon: "/profile.jpg",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
