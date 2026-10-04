@@ -5,7 +5,7 @@ export default function About() {
     <ScrollReveal>
       <section id="about" className="px-6 py-24">
         <div className="mx-auto max-w-3xl">
-          <h2 className="text-center text-2xl font-black text-heading sm:text-3xl md:text-4xl">
+          <h2 className="text-center text-2xl font-black font-heading text-heading sm:text-3xl md:text-4xl">
             About Me
           </h2>
 

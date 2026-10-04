@@ -1,9 +1,9 @@
 "use client";
 
-import { FormEvent } from "react";
+import { SubmitEvent } from "react";
 
 export default function MessageForm() {
-  const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (event: SubmitEvent<HTMLFormElement>) => {
     event.preventDefault();
     const form = event.currentTarget;
 
