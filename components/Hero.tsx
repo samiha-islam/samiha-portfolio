@@ -17,22 +17,21 @@ export default function Hero() {
           />
         </div>
 
-        
         <div className="order-2 text-center md:order-1 md:text-left">
 
           <p className="mb-4 text-sm tracking-wide font-semibold uppercase text-primary sm:text-base md:text-xl">
             Hello, I'm
           </p>
 
-          <h1 className="text-3xl font-black text-heading sm:text-4xl md:text-6xl">
+          <h1 className="-ml-1 text-3xl font-black text-heading sm:text-4xl md:text-6xl">
             Samiha Islam
           </h1>
-          
+
           <p className="mt-6 max-w-2xl text-sm leading-7 text-text sm:text-base md:text-xl">
             An aspiring AI and machine learning enthusiast with a growing
             interest in research and practical problem solving.
           </p>
-    
+
           <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center md:justify-start">
 
             <a
@@ -52,9 +51,9 @@ export default function Hero() {
 
           </div>
 
-          
           <div className="mt-6 flex justify-center gap-2.5 md:justify-start">
-            <a 
+
+            <a
               href="https://github.com/samiha-islam"
               target="_blank"
               rel="noopener noreferrer"
@@ -81,6 +80,7 @@ export default function Hero() {
             >
               <FaWhatsapp className="text-[21px]" />
             </a>
+
           </div>
 
         </div>
